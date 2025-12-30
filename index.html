@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Contrato - Equipe 360 RJ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Home Screen / Selection -->
+    <div id="home-screen" class="home-screen">
+        <div class="home-content">
+            <h1>Gerador de Contratos</h1>
+            <p>Selecione o tipo de contrato para iniciar</p>
+            <div class="home-buttons">
+                <button id="btnMonitor" class="home-btn primary-btn">
+                    <span>📄</span>
+                    CONTRATO COM MONITOR
+                </button>
+                <button id="btnNoMonitor" class="home-btn secondary-btn">
+                    <span>📄</span>
+                    CONTRATO SEM MONITOR
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="app-container" id="appContainer" style="display: none;">
+        <!-- Sidebar / Form Area -->
+        <aside class="sidebar">
+
+
+            <form id="contractForm">
+                <!-- Hidden/Fixed Contractor Details (Still editable if needed, but pre-filled) -->
+                <section class="form-section collapsed-section" style="display: none;">
+                    <h2>Dados da Contratada (Você)</h2>
+                    <div class="input-group">
+                        <label for="locadorName">Empresa / Representante</label>
+                        <input type="text" id="locadorName"
+                            value="Equipe 360 RJ. Rua Ministro Pinto da Luz 1117, Parada de Lucas. Rio de Janeiro - RJ, CEP: 21010-110, neste ato representado por Daniel Hector Gregório Segundo">
+                    </div>
+                    <div class="input-group">
+                        <label for="locadorDoc">CPF do Representante</label>
+                        <input type="text" id="locadorDoc" value="086313997-36">
+                    </div>
+                </section>
+
+
+
+                <section class="form-section">
+                    <h2>Dados do Contratante (Cliente)</h2>
+                    <div class="input-group">
+                        <label for="clientName">Nome Completo</label>
+                        <input type="text" id="clientName" placeholder="Nome do Cliente">
+                    </div>
+                    <div class="input-group">
+                        <label for="clientDoc">CPF</label>
+                        <input type="text" id="clientDoc" placeholder="000.000.000-00">
+                    </div>
+                    <div class="input-group">
+                        <label for="clientStreet">Endereço (Rua/Av)</label>
+                        <input type="text" id="clientStreet" placeholder="Nome da Rua">
+                    </div>
+                    <div style="display: flex; gap: 10px;">
+                        <div class="input-group" style="flex: 1;">
+                            <label for="clientNumber">Número</label>
+                            <input type="text" id="clientNumber" placeholder="123">
+                        </div>
+                        <div class="input-group" style="flex: 1;">
+                            <label for="clientComplement">Complemento</label>
+                            <input type="text" id="clientComplement" placeholder="Apto 101">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="clientNeighborhood">Bairro</label>
+                        <input type="text" id="clientNeighborhood" placeholder="Bairro">
+                    </div>
+                    <div style="display: flex; gap: 10px;">
+                        <div class="input-group" style="flex: 3;">
+                            <label for="clientCity">Cidade</label>
+                            <input type="text" id="clientCity" placeholder="Cidade">
+                        </div>
+                        <div class="input-group" style="flex: 1;">
+                            <label for="clientState">UF</label>
+                            <input type="text" id="clientState" placeholder="RJ">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="clientPhone">Telefone / WhatsApp</label>
+                        <input type="text" id="clientPhone" placeholder="(21) 90000-0000">
+                    </div>
+                </section>
+
+                <hr>
+
+                <section class="form-section">
+                    <h2>Evento & Equipamentos</h2>
+                    <!-- Fields for Contract WITH Monitor -->
+                    <div id="monitorFields">
+                        <div class="input-group">
+                            <label for="eventDate">Data do Evento</label>
+                            <input type="date" id="eventDate">
+                        </div>
+                        <div class="input-group">
+                            <label>Horário do Evento</label>
+                            <div style="display: flex; gap: 10px;">
+                                <input type="time" id="timeStart" placeholder="Início" style="flex:1">
+                                <input type="time" id="timeEnd" placeholder="Fim" style="flex:1">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fields for Contract WITHOUT Monitor -->
+                    <div id="noMonitorFields" style="display: none;">
+                        <div class="input-group">
+                            <label>Data e Horário de Entrega</label>
+                            <div style="display: flex; gap: 10px;">
+                                <input type="date" id="deliveryDate" style="flex: 2;">
+                                <input type="time" id="deliveryTime" style="flex: 1;">
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Data e Horário de Retirada</label>
+                            <div style="display: flex; gap: 10px;">
+                                <input type="date" id="pickupDate" style="flex: 2;">
+                                <input type="time" id="pickupTime" style="flex: 1;">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="eventAddress">Endereço do Evento</label>
+                        <input type="text" id="eventAddress" placeholder="Deixe em branco se for o mesmo do cliente">
+                    </div>
+                    <div class="input-group">
+                        <label for="items">Itens Locados (Objeto)</label>
+                        <textarea id="items" rows="4" placeholder="Ex: Kit Xbox 360 + Kit Karaokê..."></textarea>
+                    </div>
+                </section>
+
+                <hr>
+
+                <section class="form-section">
+                    <h2>Valores</h2>
+                    <div class="input-group">
+                        <label for="totalValue">Valor Total (R$)</label>
+                        <input type="text" id="totalValue" placeholder="500,00">
+                    </div>
+                    <div class="input-group">
+                        <label for="signalValue">Sinal (R$)</label>
+                        <input type="text" id="signalValue" placeholder="100,00">
+                    </div>
+                </section>
+
+                <div class="actions">
+                    <button type="button" id="btnPreview" class="primary-btn">Atualizar Prévia</button>
+                    <button type="button" id="btnPrint" class="secondary-btn">Imprimir / Salvar PDF</button>
+                    <!-- <button type="button" id="btnCopy" class="secondary-btn">Copiar Texto</button> -->
+                </div>
+            </form>
+        </aside>
+
+        <!-- Preview Area -->
+        <main class="preview-container">
+            <div id="contractPreview" class="paper">
+                <!-- Contract content will be injected here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
