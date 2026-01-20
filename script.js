@@ -121,7 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             clause3Text = `<strong>Cláusula 3ª.</strong> A locação dos equipamentos e/ou serviços objeto deste contrato será realizada pelo período de uma diária.`;
 
-            clause11Text = `<strong>Cláusula 11ª.</strong> O CONTRATANTE declara receber os equipamentos em perfeito estado de funcionamento e conservação, assumindo total responsabilidade por qualquer dano, avaria, roubo ou furto que venha a ocorrer durante o período de locação, comprometendo-se a ressarcir a CONTRATADA pelo valor de mercado do equipamento, bem como pelos lucros cessantes durante o período de reposição.`;
+            clause11Text = `<strong>Cláusula 15ª.</strong> O CONTRATANTE declara receber os equipamentos em perfeito estado de funcionamento e conservação, assumindo total responsabilidade por qualquer dano, avaria, roubo ou furto que venha a ocorrer durante o período de locação, comprometendo-se a ressarcir a CONTRATADA pelo valor de mercado do equipamento, bem como pelos lucros cessantes durante o período de reposição.`;
 
         } else {
             // MONITOR / EVENT
@@ -133,7 +133,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             clause3Text = `<strong>Cláusula 3ª.</strong> O evento terá início às <strong>${timeStart}</strong> horas, encerrando-se às <strong>${timeEnd}</strong> horas.`;
 
-            clause11Text = `<strong>Cláusula 11ª.</strong> Manter no local do evento no mínimo um monitor, a fim de realizar a montagem e desmontagem dos equipamentos, bem como auxiliar aos presentes na utilização do equipamento.`;
+            clause11Text = `<strong>Cláusula 15ª.</strong> Manter no local do evento no mínimo um monitor, a fim de realizar a montagem e desmontagem dos equipamentos, bem como auxiliar aos presentes na utilização do equipamento.`;
         }
 
         return `
@@ -166,38 +166,47 @@ document.addEventListener('DOMContentLoaded', () => {
             <p><strong>Cláusula 4ª.</strong> Se o CONTRATANTE desejar ampliar o horário da locação, deverá ser em comum acordo com a CONTRATADA, e caso haja acordo, será cobrada taxa extra.</p>
 
             <div class="contract-section-title">DAS OBRIGAÇÕES DO CONTRATANTE</div>
-            <p><strong>Cláusula 5ª.</strong> O CONTRATANTE compromete-se a manter à disposição da CONTRATADA todos os meios necessários para execução dos serviços, ou seja, energia elétrica, iluminação e local adequado para a realização das atividades.</p>
+            <p><strong>Cláusula 5ª.</strong> O CONTRATANTE compromete-se a manter à disposição da CONTRATADA todos os meios necessários para execução dos serviços, ou seja, energia elétrica (127 volts), iluminação e local adequado para a realização das atividades.</p>
 
             <p><strong>Cláusula 6ª.</strong> Se o evento for realizado em condomínio ou prédio, o CONTRATANTE deverá avisar com antecedência aos seguranças e à portaria a chegada dos funcionários da CONTRATADA, facilitando a entrada com veículo nas dependências, para carga e descarga de material.</p>
             
-            <p><strong>Cláusula 7ª.</strong> O CONTRATANTE deverá efetuar o pagamento na forma e condições estabelecidas na cláusula 12ª.</p>
+            <p><strong>Cláusula 7ª.</strong> O CONTRATANTE deverá efetuar o pagamento na forma e condições estabelecidas na cláusula 16ª.</p>
             
             <p><strong>Cláusula 8ª.</strong> O CONTRATANTE deverá avisar com antecedência de no mínimo 48 horas em caso de alteração da data e horário do evento para que seja acordada nova data e horário, disponível com a agenda da CONTRATADA, desde que haja disponibilidade na mesma.</p>
 
-            <div class="contract-section-title">DAS OBRIGAÇÕES DA CONTRATADA</div>
-            <p><strong>Cláusula 9ª.</strong> É dever da CONTRATADA oferecer ao contratante a cópia do presente instrumento, contendo todas as especificidades da prestação de serviço contratado.</p>
+            <div class="contract-section-title">DAS CONDIÇÕES PARA EXECUÇÃO DOS SERVIÇOS</div>
+            <p><strong>Cláusula 9ª.</strong> O local de montagem dos equipamentos deve ser, obrigatoriamente, coberto, protegendo-os de sol e chuva.</p>
             
-            <p><strong>Cláusula 10ª.</strong> Se houver atraso por parte da CONTRATADA, esta deverá compensar ao final do período.</p>
+            <p><strong>Cláusula 10ª.</strong> No caso de utilização de sensor de movimentos (Kinect), o local de instalação não poderá receber incidência de luz solar direta, para garantir o funcionamento do equipamento.</p>
+
+            <p><strong>Cláusula 11ª.</strong> Em eventos realizados ao ar livre, o CONTRATANTE deverá providenciar cobertura adequada e garantir as mesmas condições descritas acima, de forma a permitir o correto funcionamento dos equipamentos.</p>
+
+            <p><strong>Cláusula 12ª.</strong> Caso qualquer dessas condições não seja atendida, a CONTRATADA não se responsabiliza por falhas, interrupções ou pela impossibilidade de realização total ou parcial dos serviços, não cabendo reembolso, desconto ou indenização. Nessa situação, a CONTRATADA poderá suspender ou encerrar as atividades, sem que isso configure descumprimento de contrato.</p>
+
+            <div class="contract-section-title">DAS OBRIGAÇÕES DA CONTRATADA</div>
+            <p><strong>Cláusula 13ª.</strong> É dever da CONTRATADA oferecer ao contratante a cópia do presente instrumento, contendo todas as especificidades da prestação de serviço contratado.</p>
+            
+            <p><strong>Cláusula 14ª.</strong> Se houver atraso por parte da CONTRATADA, esta deverá compensar ao final do período.</p>
             
             <p>${clause11Text}</p>
 
             <div class="contract-section-title">DO PREÇO E DAS CONDIÇÕES DE PAGAMENTO</div>
-            <p><strong>Cláusula 12ª.</strong> O presente serviço será remunerado pela quantia total de <strong>R$ ${totalValue}</strong>, onde o CONTRATANTE fará o depósito/transferência/Pix de um sinal de <strong>R$ ${signalValue}</strong>. Em caso de cancelamento, este valor não é reembolsável. O mesmo pode ser utilizado como crédito para uma próxima contratação.</p>
-            <p>Parágrafo único. O pagamento do valor restante deverá ser efetuado pelo CONTRATANTE em espécie ou via Pix, imediatamente após o recebimento dos equipamentos devidamente testados e instalados.</p>
+            <p><strong>Cláusula 16ª.</strong> O presente serviço será remunerado pela quantia total de <strong>R$ ${totalValue}</strong>, onde o CONTRATANTE fará o depósito/transferência/Pix de um sinal de <strong>R$ ${signalValue}</strong>. Em caso de cancelamento, este valor não é reembolsável. O mesmo pode ser utilizado como crédito para uma próxima contratação.</p>
+            <p>Parágrafo único. O pagamento do valor restante deverá ser efetuado pelo CONTRATANTE em espécie ou via Pix, imediatamente após a instalação ou recebimento dos equipamentos devidamente testados e instalados.</p>
 
             <div class="contract-section-title">DA RESCISÃO IMOTIVADA</div>
-            <p><strong>Cláusula 13ª.</strong> Se a desistência for por parte do CONTRATANTE haverá a perda do sinal dado.</p>
+            <p><strong>Cláusula 17ª.</strong> Se a desistência for por parte do CONTRATANTE haverá a perda do sinal dado.</p>
             
-            <p><strong>Cláusula 14ª.</strong> Se a desistência for por parte da CONTRATADA, esta deverá ressarcir integralmente o valor do sinal dado pelo CONTRATANTE, salvo se ocorrer o previsto na Cláusula 8ª, não cabendo, nesse caso, nem a devolução do sinal de 20% (vinte por cento)</p>
+            <p><strong>Cláusula 18ª.</strong> Se a desistência for por parte da CONTRATADA, esta deverá ressarcir integralmente o valor do sinal dado pelo CONTRATANTE, salvo se ocorrer o previsto na Cláusula 8ª, não cabendo, nesse caso, nem a devolução do sinal de 20% (vinte por cento)</p>
             <p>Parágrafo único. Em caso de o CONTRATANTE não atender às especificações da Cláusula 5ª, e desejar cancelar o serviço, não haverá devolução do sinal para cobrir as custas de transporte.</p>
 
             <div class="contract-section-title">DAS CONDIÇÕES GERAIS</div>
-            <p><strong>Cláusula 15ª.</strong> Fica compactuada entre as partes a total inexistência de vínculo trabalhista entre as partes contratantes, excluindo as obrigações previdenciárias e os encargos sociais, não havendo entre CONTRATADA e CONTRATANTE qualquer tipo de relação de subordinação.</p>
+            <p><strong>Cláusula 19ª.</strong> Fica compactuada entre as partes a total inexistência de vínculo trabalhista entre as partes contratantes, excluindo as obrigações previdenciárias e os encargos sociais, não havendo entre CONTRATADA e CONTRATANTE qualquer tipo de relação de subordinação.</p>
 
-            <p><strong>Cláusula 16ª.</strong> Salvo com a expressa autorização do CONTRATANTE, não pode a CONTRATADA transferir ou subcontratar os serviços previstos neste instrumento, sob o risco de ocorrer à rescisão imediata.</p>
+            <p><strong>Cláusula 20ª.</strong> Salvo com a expressa autorização do CONTRATANTE, não pode a CONTRATADA transferir ou subcontratar os serviços previstos neste instrumento, sob o risco de ocorrer à rescisão imediata.</p>
 
             <div class="contract-section-title">DO FORO</div>
-            <p><strong>Cláusula 17ª.</strong> Para dirimir quaisquer controvérsias oriundas do presente contrato, as partes elegem o foro da comarca do Estado do Rio de Janeiro. Por estarem assim justos e contratados, firmam o presente instrumento, em duas vias de igual teor.</p>
+            <p><strong>Cláusula 21ª.</strong> Para dirimir quaisquer controvérsias oriundas do presente contrato, as partes elegem o foro da comarca do Estado do Rio de Janeiro. Por estarem assim justos e contratados, firmam o presente instrumento, em duas vias de igual teor.</p>
             
             <br>
             <p style="text-align: right;">Rio de Janeiro, ${getTodayFullDate()}.</p>
@@ -237,6 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // Format back to PT-BR currency style
             inputs.signalValue.value = signal.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            inputs.totalValue.value = numericValue.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
         }
     });
 
